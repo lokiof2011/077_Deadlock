@@ -18,7 +18,7 @@ if os.name == 'nt':
     pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
 # On Linux (cloud host): requires `apt-get install tesseract-ocr`
 
-  # set this in your environment — never hardcode it
+ # set this in your environment — never hardcode it
 VT_BASE_URL = "https://www.virustotal.com/api/v3/domains"
 
 app = FastAPI(title="PhishGuard Intelligence")
@@ -276,14 +276,23 @@ HTML_LAYOUT = """<!DOCTYPE html>
 <body class="min-h-screen bg-slate-950 text-slate-100 p-6 md:p-12 font-sans">
   <div class="max-w-4xl mx-auto space-y-8">
 
-    <div class="flex items-center gap-3 border-b border-slate-800 pb-6">
-      <div class="p-3 bg-cyan-500/10 rounded-xl border border-cyan-500/20 text-cyan-400">
-        <i data-lucide="shield" class="w-8 h-8"></i>
+    <div class="flex items-center justify-between border-b border-slate-800 pb-6">
+      <div class="flex items-center gap-3">
+        <div class="p-3 bg-cyan-500/10 rounded-xl border border-cyan-500/20 text-cyan-400">
+          <i data-lucide="shield" class="w-8 h-8"></i>
+        </div>
+        <div>
+          <h1 class="text-2xl font-bold tracking-tight">PhishGuard Intelligence</h1>
+          <p class="text-sm text-slate-400">Typosquatting, VirusTotal & AI Smishing OCR Inspector</p>
+        </div>
       </div>
-      <div>
-        <h1 class="text-2xl font-bold tracking-tight">PhishGuard Intelligence</h1>
-        <p class="text-sm text-slate-400">Typosquatting, VirusTotal & AI Smishing OCR Inspector</p>
-      </div>
+      <a href="https://github.com/lokiof2011/077_Deadlock" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="flex items-center gap-2 px-4 py-2 bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-cyan-500/50 text-slate-200 text-sm font-medium rounded-xl transition-all shadow-sm">
+        <i data-lucide="github" class="w-4 h-4"></i>
+        <span>Get Extension</span>
+      </a>
     </div>
 
     <div class="bg-slate-900 border border-slate-800 rounded-2xl p-2 flex gap-2">
